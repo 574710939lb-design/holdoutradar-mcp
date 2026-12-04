@@ -15,7 +15,7 @@ Open-source, **zero-dependency** read-only MCP server and standalone 5-minute ba
 Most crypto breakout backtests show smooth curves by ignoring round-trip friction and optimizing parameters on in-sample bars. Reproduce our baseline benchmark locally on public Binance Vision klines with **zero API keys**:
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/holdoutradar-mcp.git
+git clone https://github.com/574710939lb-design/holdoutradar-mcp.git
 cd holdoutradar-mcp
 npm run reproduce
 ```
