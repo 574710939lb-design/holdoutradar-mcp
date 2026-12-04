@@ -1,0 +1,30 @@
+{
+  "name": "holdoutradar-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency read-only MCP server & 5m 2x-slippage falsification toolkit for HoldoutRadar (Kraken USD & Binance USDT).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "holdoutradar-mcp": "./bin/holdoutradar-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/holdoutradar-mcp.mjs",
+    "reproduce": "node ./scripts/reproduce-5m-falsification.mjs",
+    "test": "node ./tests/mcp-smoke.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "crypto",
+    "quant",
+    "backtesting",
+    "bonferroni",
+    "overfitting",
+    "kraken",
+    "slippage"
+  ],
+  "homepage": "https://holdoutradar.com",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
