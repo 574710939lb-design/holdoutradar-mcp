@@ -24,6 +24,11 @@
     "slippage"
   ],
   "homepage": "https://holdoutradar.com",
+  "author": "HoldoutRadar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/574710939lb-design/holdoutradar-mcp.git"
+  },
   "engines": {
     "node": ">=20.0.0"
   }

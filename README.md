@@ -34,7 +34,20 @@ node ./scripts/reproduce-5m-falsification.mjs --symbols=BTCUSDT,ETHUSDT,SOLUSDT,
 
 ## Use as a Read-Only MCP Server (Claude Desktop / Cursor / Antigravity)
 
-Add this block to your MCP client config (`npx` or local clone, zero environment secrets required):
+Run directly with zero setup via `npx`, or clone locally (zero environment secrets required):
+
+```json
+{
+  "mcpServers": {
+    "holdoutradar": {
+      "command": "npx",
+      "args": ["-y", "github:574710939lb-design/holdoutradar-mcp"]
+    }
+  }
+}
+```
+
+Local clone config:
 
 ```json
 {
